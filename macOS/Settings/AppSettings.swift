@@ -8,6 +8,10 @@ struct AppSettings: View {
         Form {
             LaunchAtLogin.Toggle()
             
+            Section {
+                PrivacyPolicyButton()
+            }
+            
             //Section {
             //    Text("Active \(vm.active)")
             //    Text("AllFree \(vm.allFree)")
