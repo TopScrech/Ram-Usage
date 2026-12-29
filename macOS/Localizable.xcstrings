@@ -2,7 +2,6 @@
   "sourceLanguage" : "en",
   "strings" : {
     "App" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -43,7 +42,6 @@
       }
     },
     "Cache" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -84,7 +82,6 @@
       }
     },
     "Compressed" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -248,7 +245,6 @@
       }
     },
     "Free" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -534,9 +530,6 @@
           }
         }
       }
-    },
-    "RAM Usage" : {
-      "shouldTranslate" : false
     },
     "Refresh" : {
       "extractionState" : "stale",
@@ -825,7 +818,6 @@
       }
     },
     "Used" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -907,7 +899,6 @@
       }
     },
     "Wired" : {
-      "extractionState" : "stale",
       "localizations" : {
         "de" : {
           "stringUnit" : {
@@ -988,42 +979,42 @@
         }
       }
     },
-    "You can add this widget to your desktop" : {
+    "You can add a widget to your desktop" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Du kannst dieses Widget zu deinem Schreibtisch hinzufügen"
+            "value" : "Du kannst ein Widget zu deinem Schreibtisch hinzufügen"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vous pouvez ajouter ce widget à votre bureau"
+            "value" : "Vous pouvez ajouter un widget à votre bureau"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "U kunt deze widget aan uw bureaublad toevoegen"
+            "value" : "U kunt een widget aan uw bureaublad toevoegen"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вы можете добавить этот виджет на свой рабочий стол"
+            "value" : "Вы можете добавить виджет на свой рабочий стол"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu araç takımını masaüstünüze ekleyebilirsiniz"
+            "value" : "Masaüstünüze bir araç takımı ekleyebilirsiniz"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ви можете додати цей віджет на робочий стіл"
+            "value" : "Ви можете додати віджет на робочий стіл"
           }
         }
       }
