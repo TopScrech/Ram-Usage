@@ -10,11 +10,10 @@ struct RamUsage: App {
         //                .environment(vm)
         //        }
         
-        MenuBarExtra("Menu Bar Extra", systemImage: "externaldrive") {
-            AppContainer()
+        MenuBarExtra("Menu Bar Extra", systemImage: "memorychip") {
+            HomeView()
                 .environment(vm)
-                .frame(width: 400)
-                .frame(minHeight: 250, maxHeight: 300)
+                .frame(width: 300)
         }
         .menuBarExtraStyle(.window)
         

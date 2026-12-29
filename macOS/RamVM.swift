@@ -141,11 +141,10 @@ final class RamVM {
         WidgetCenter.shared.reloadAllTimelines()
     }
     
-    func startUpdating() {
-        Timer.scheduledTimer(withTimeInterval: 0.2, repeats: true) { _ in
-            Task { @MainActor in
-                self.refresh()
-            }
+    func keepUpdating() async {
+        while !Task.isCancelled {
+            refresh()
+            try? await Task.sleep(for: .seconds(1))
         }
     }
     
